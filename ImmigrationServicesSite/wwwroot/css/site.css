@@ -1373,7 +1373,7 @@ header nav {
     /* 🇧🇷 Português */
     .language-btn[data-lang="pt"]::before {
         background-image: url('../img/flags/br.png.png');
-    }
+    } 
 
     /* 🇪🇸 Espanhol */
     .language-btn[data-lang="es"]::before {
