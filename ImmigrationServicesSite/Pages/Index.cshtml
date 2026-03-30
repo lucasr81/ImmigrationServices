@@ -1,0 +1,307 @@
+﻿@page
+@{
+    Layout = "_Layout";
+}
+
+<!-- Tela de carregamento (apresenta um indicador enquanto a página inicializa) -->
+<div class="loading" id="loading">
+        <div class="loading-content">
+        <div class="loading-icon"></div>
+        <h2 id="loading-title">121 Immigra Services Group LLC</h2>
+        <p id="loading-subtitle">Establishing Excellence</p>
+    </div>
+</div>
+<!-- Cabeçalho (fixo no topo, contém navegação e seletor de idioma) -->
+<header class="header" id="header">
+    <div class="nav-container">
+
+        <!-- LOGO / Identidade do escritório -->
+        <a href="#" class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-gavel"></i>
+            </div>
+            <div>
+                <span id="logo-name" data-translate="logoName">121 Immigra Services Group LLC</span>
+                <span class="logo-tagline" id="logo-tagline" data-translate="logoTagline">Legal Counsel Since 1998</span>
+            </div>
+        </a>
+
+        <!-- Navegação principal -->
+        <nav>
+
+            <!-- MENU DESKTOP (links de navegação principais) -->
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" data-translate="navHome">Home</a></li>
+                <li class="nav-item"><a href="#services" data-translate="navServices">Practice Areas</a></li>
+                <li class="nav-item"><a href="#about" data-translate="navAbout">About</a></li>
+                <li class="nav-item"><a href="#contact" data-translate="navContact">Contact</a></li>
+            </ul>
+
+            <!-- Seletor de idioma (versão desktop) -->
+            <div class="language-switcher desktop-lang">
+                <button class="language-btn active" data-lang="en">EN</button>
+                <button class="language-btn" data-lang="pt">PT</button>
+                <button class="language-btn" data-lang="es">ES</button>
+            </div>
+
+            <!-- Botão hamburguer (versão mobile) -->
+            <button class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Menu mobile (aparece ao clicar no botão hamburguer) -->
+            <div class="mobile-menu" id="mobile-menu">
+                <ul>
+                    <li><a href="#home" data-translate="navHome">Home</a></li>
+                    <li><a href="#services" data-translate="navServices">Practice Areas</a></li>
+                    <li><a href="#about" data-translate="navAbout">About</a></li>
+                    <li><a href="#contact" data-translate="navContact">Contact</a></li>
+                </ul>
+
+                <!-- Seletor de idioma (versão mobile) -->
+                <div class="language-switcher mobile-lang">
+                    <button class="language-btn active" data-lang="en">EN</button>
+                    <button class="language-btn" data-lang="pt">PT</button>
+                    <button class="language-btn" data-lang="es">ES</button>
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</header>
+<!-- Seção Hero (área principal / destaque do site) -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-badge" id="hero-badge" data-translate="heroBadge">ESTABLISHED 1998</div>
+        <h1 id="hero-title">Justice Delivered with Precision</h1>
+        <p class="hero-subtitle" id="hero-subtitle">For over twenty-five years, we have represented clients with unwavering commitment to excellence and the highest ethical standards in the legal profession.</p>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary" onclick="scrollToSection('contact')">
+                <i class="fas fa-phone"></i>
+                <span id="free-consultation" data-translate="freeConsultation">Schedule Consultation</span>
+            </a>
+            <a href="#services" class="btn btn-secondary" onclick="scrollToSection('services')">
+                <i class="fas fa-briefcase"></i>
+                <span id="our-services" data-translate="ourServices">Our Practice</span>
+            </a>
+        </div>
+    </div>
+</section>
+<!-- Seção de Serviços (áreas de atuação) -->
+<section class="services" id="services">
+    <div class="container">
+        <h2 class="section-title" id="services-title">Areas of Practice</h2>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-gavel"></i>
+                </div>
+                <h3 id="criminal-defense">Criminal Defense</h3>
+                <p id="criminal-defense-desc">Sophisticated representation in complex federal and state criminal matters. From white-collar investigations to violent crime defense, we protect your rights with strategic precision.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3 id="civil-litigation">Civil Litigation</h3>
+                <p id="civil-litigation-desc">Comprehensive litigation services for complex commercial disputes, contract enforcement, and high-stakes civil matters. Proven results in federal and state courts.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3 id="family-law">Family Law</h3>
+                <p id="family-law-desc">Discreet and strategic counsel for complex matrimonial matters, child custody arrangements, and family law litigation. Protecting your interests with sensitivity and expertise.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-building"></i>
+                </div>
+                <h3 id="business-law">Business Law</h3>
+                <p id="business-law-desc">Strategic transactional and regulatory counsel for multinational corporations and emerging enterprises. Structuring complex commercial transactions with precision.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 id="personal-injury">Personal Injury</h3>
+                <p id="personal-injury-desc">Aggressive representation for catastrophic injury claims and wrongful death actions. Securing maximum compensation through meticulous case preparation and expert testimony.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fas fa-file-contract"></i>
+                </div>
+                <h3 id="estate-planning">Estate Planning</h3>
+                <p id="estate-planning-desc">Comprehensive wealth preservation strategies including sophisticated trust structures, estate tax planning, and probate administration for high-net-worth individuals.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Seção Sobre (informações institucionais e credenciais) -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-image fade-in-left">
+                <img src="~/imagens/dra.png" alt="121 Immigra Services Group LLC" loading="lazy">
+            </div>
+            <div class="about-text fade-in-right">
+                <h2 id="about-title">A Legacy of Distinguished Service</h2>
+                <p id="about-desc">At <span class="highlight">121 Immigra Services Group LLC</span>, our commitment to the rule of law and zealous advocacy has earned us the enduring trust of clients throughout the United States. Our principled approach combines intellectual rigor with practical wisdom.</p>
+
+                <div class="credentials">
+                    <h4 id="credentials-title">Professional Distinctions</h4>
+                    <div class="credential-item">
+                        <div class="credential-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div>
+                            <strong id="bar-admitted">Bar Admissions:</strong> <br>
+                            <span id="bar-states">California, New York, District of Columbia, U.S. Supreme Court</span>
+                        </div>
+                    </div>
+                    <div class="credential-item">
+                        <div class="credential-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <strong id="clients-served">Representative Matters:</strong> <br>
+                            <span id="client-number">500+ Complex Cases</span>
+                        </div>
+                    </div>
+                    <div class="credential-item">
+                        <div class="credential-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div>
+                            <strong id="cases-won">Professional Recognition:</strong> <br>
+                            <span id="success-rate">AV Preeminent® Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary" onclick="scrollToSection('contact')" id="meet-team">
+                    <i class="fas fa-handshake"></i>
+                    <span id="meet-team-text">Engage Our Counsel</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Seção de Contato (informações e formulário de contato) -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact-content">
+            <div class="contact-info fade-in-left">
+                <h3 id="contact-title">Engage Our Services</h3>
+                <p id="contact-subtitle">Our attorneys are prepared to provide strategic counsel tailored to your specific circumstances. Initial consultations are conducted with complete confidentiality.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <strong id="address-label">Principal Office:</strong><br>
+                        <span id="address">One Financial Plaza<br>Suite 1800<br>Los Angeles, CA 90071</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <strong id="phone-label">Telephone:</strong><br>
+                        <a href="tel:+12135551234" id="phone">(213) 555-1234</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <strong id="email-label">Confidential:</strong><br>
+                        <a href="mailto:reception@lawsonassociates.com" id="email">reception@lawsonassociates.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form fade-in-right" id="contact-form">
+                <div class="form-group">
+                    <label for="name" id="name-label">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" id="email-form-label">Email Address *</label>
+                    <input type="email" id="email-form" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone" id="phone-form-label">Telephone *</label>
+                    <input type="tel" id="phone-form" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" id="message-label">Nature of Legal Matter</label>
+                    <textarea id="message" name="message" placeholder="Please provide a brief description of your legal concern..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    <span id="send-message">Submit Inquiry</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+<!-- Botão WhatsApp (link rápido para contato via WhatsApp) -->
+<a href="https://wa.me/12135551234?text=Good%20afternoon.%20I%20would%20like%20to%20schedule%20a%20confidential%20consultation%20with%20Lawson%20&%20Associates." class="whatsapp-btn" target="_blank" id="whatsapp-link" data-translate="whatsappText" aria-label="Contact us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+<!-- Rodapé (informações adicionais, links e avisos legais) -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 id="footer-title">121 Immigra Services Group LLC</h3>
+                <p id="footer-desc">Principled representation through insight, experience, and unwavering commitment to our clients' interests and the rule of law.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" id="linkedin-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" id="twitter-social" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3 id="quick-links">Navigation</h3>
+                <ul>
+                    <li><a href="#services" onclick="scrollToSection('services')" id="services-link">Practice Areas</a></li>
+                    <li><a href="#about" onclick="scrollToSection('about')" id="about-link">Our Firm</a></li>
+                    <li><a href="#contact" onclick="scrollToSection('contact')" id="contact-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 id="professional-services">Professional Services</h3>
+                <ul>
+                    <li><a href="#" id="attorney-search">Attorney Search</a></li>
+                    <li><a href="#" id="case-status">Case Status</a></li>
+                    <li><a href="#" id="resources">Legal Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 id="legal-notice">Legal Notice</h3>
+                <ul>
+                    <li><a href="#" id="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="#" id="terms-service">Terms of Engagement</a></li>
+                    <li><a href="#" id="disclaimer">Important Disclaimers</a></li>
+                </ul>
+            </div>
+        </div>
+
+
+
+                <div class="footer-bottom">
+                    <p id="copyright">
+                        &copy; 2025 121 Immigra Services Group LLC. All Rights Reserved. |
+                        Member of the California and New York Bar Associations. |
+                        Principal Office: Los Angeles, California.
+                    </p>
+                </div>
