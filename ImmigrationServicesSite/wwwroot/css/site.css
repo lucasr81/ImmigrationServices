@@ -1393,5 +1393,3 @@ header nav {
         .language-btn.active::before {
             box-shadow: 0 0 0 2px var(--accent-gold);
         }
-
-
